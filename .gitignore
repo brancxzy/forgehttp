@@ -1,0 +1,6 @@
+*.o
+forgehttp
+forgehttp_test
+.DS_Store
+.vscode/
+.idea/
