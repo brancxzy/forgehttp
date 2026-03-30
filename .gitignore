@@ -1,6 +1,9 @@
 *.o
 forgehttp
 forgehttp_test
+forgehttp_asan
+forgehttp_debug
+*.dSYM/
 .DS_Store
 .vscode/
 .idea/
